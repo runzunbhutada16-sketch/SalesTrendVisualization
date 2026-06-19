@@ -1,0 +1,21 @@
+Installing required packages: pandas numpy matplotlib tabulate
+Run: pip install pandas numpy matplotlib tabulate
+
+Sample data created at sales_data.csv
+
+ SALES TREND VISUALIZATION
+
+1. Show Summary
+2. Monthly Sales Trend - Line Chart
+3. Product Performance - Bar Chart
+4. Regional Distribution - Pie Chart
+5. Yearly Comparison - Bar Chart
+6. Export Reports to CSV
+7. Exit
+
+Enter choice [1-7]: 1
+
+ SALES SUMMARY
+
++-------------------+-------------+
+| Metric            | Value
