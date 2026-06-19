@@ -64,9 +64,9 @@ Future Enhancements
 - Machine Learning-Based Trend Analysis
 - Web-Based Analytics Interface
 
-   AUTHOR: RUNZUN M. BHUTADA
-  INTERNID: CITS2504
-
 License
-
 This project is intended for educational and portfolio purposes and demonstrates practical applications of Python in data analytics and business intelligence.
+
+AUTHOR: RUNZUN M. BHUTADA
+INTERNID: CITS2504
+
